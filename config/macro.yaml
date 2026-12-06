@@ -1,0 +1,7 @@
+# Global macro assumptions, applied to every company.
+# Keys that a model doesn't use are ignored, so this file is shared by all models.
+
+risk_free_rate: auto        # "auto" = latest 10Y Treasury yield from FRED (DGS10); or pin a number, e.g. 0.045
+equity_risk_premium: 0.045  # Implied US ERP. Damodaran publishes it monthly: pages.stern.nyu.edu/~adamodar
+marginal_tax_rate: 0.25     # US federal 21% + average state
+terminal_growth: 0.025      # Long-run nominal growth; keep at or below the risk-free rate

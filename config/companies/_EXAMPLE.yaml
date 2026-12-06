@@ -1,0 +1,10 @@
+# Per-company overrides. Copy to <TICKER>.yaml (e.g. AAPL.yaml) and keep only what you want to pin.
+# These beat sector defaults and values derived from financials, but scenarios and CLI --set still apply on top.
+
+# revenue_growth: 0.07
+# high_growth_years: 5
+# target_operating_margin: 0.30
+# margin_convergence_years: 3
+# sales_to_capital: 2.0
+# unlevered_beta: 1.1
+# terminal_roic: 0.20   # durable moat: terminal growth creates value

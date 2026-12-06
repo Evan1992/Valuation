@@ -1,0 +1,16 @@
+# Scenarios are applied on top of everything except CLI overrides.
+# Use {add: x} / {mul: x} to shift the resolved value instead of replacing it.
+
+bear:
+  revenue_growth: { add: -0.03 }
+  target_operating_margin: { mul: 0.85 }
+  equity_risk_premium: { add: 0.01 }
+
+bull:
+  revenue_growth: { add: 0.03 }
+  target_operating_margin: { mul: 1.10 }
+  equity_risk_premium: { add: -0.005 }
+
+high_rates:
+  risk_free_rate: { add: 0.015 }
+  credit_spread: { add: 0.01 }
